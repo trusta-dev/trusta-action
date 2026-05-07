@@ -1,0 +1,16 @@
+{
+  "name": "trusta-action",
+  "version": "1.0.0",
+  "description": "GitHub Action for reporting build evidence to Trusta",
+  "main": "index.js",
+  "scripts": {
+    "build": "ncc build index.js -o dist --minify --no-source-map-register",
+    "package": "npm run build"
+  },
+  "dependencies": {
+    "@actions/core": "^1.10.1"
+  },
+  "devDependencies": {
+    "@vercel/ncc": "^0.38.1"
+  }
+}
