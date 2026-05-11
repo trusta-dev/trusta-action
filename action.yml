@@ -1,22 +1,18 @@
-name: 'Trusta'
-description: 'Report build evidence to Trusta to keep your trust profile up to date'
+name: 'Trusta Trust Signal'
+description: 'Scan your repo and report trust signals to Trusta to keep your trust profile up to date'
 author: 'Trusta'
 branding:
   icon: 'shield'
   color: 'blue'
 
 inputs:
+  collector_secret:
+    description: 'Trusta collector secret (TRUSTA_COLLECTOR_SECRET)'
+    required: true
   api_url:
     description: 'Trusta API base URL'
     required: false
     default: 'https://api.trusta.dev'
-  project_id:
-    description: 'Trusta project ID'
-    required: true
-  repo_url:
-    description: 'GitHub repository URL (auto-detected if omitted)'
-    required: false
-    default: ''
 
 runs:
   using: 'node20'
